@@ -1,431 +1,431 @@
 {
- "updated": "2026-12-11 07:09",
+ "updated": "2026-12-12 07:45",
  "quotes": {
   "0050": {
-   "close": 90.45,
+   "close": 91.1,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "006208": {
-   "close": 203.1,
+   "close": 205.65,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "00935": {
-   "close": 44.4,
+   "close": 45.19,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "2330": {
-   "close": 2110.0,
+   "close": 2010.0,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "1305": {
-   "close": 9.99,
+   "close": 9.65,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "1312": {
-   "close": 10.6,
+   "close": 10.15,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2206": {
-   "close": 61.7,
+   "close": 61.0,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2316": {
-   "close": 135.0,
+   "close": 128.5,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2329": {
-   "close": 31.3,
+   "close": 28.9,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2504": {
-   "close": 32.7,
+   "close": 31.8,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2603": {
-   "close": 259.5,
+   "close": 251.5,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2727": {
-   "close": 225.5,
+   "close": 222.5,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3059": {
-   "close": 34.55,
+   "close": 34.5,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3484": {
-   "close": 38.55,
+   "close": 38.25,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3535": {
-   "close": 50.7,
+   "close": 47.75,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "4163": {
-   "close": 120.5,
+   "close": 119.0,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "4543": {
-   "close": 21.1,
+   "close": 20.3,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "4960": {
-   "close": 23.35,
+   "close": 21.8,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "5263": {
-   "close": 87.5,
+   "close": 85.1,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "6169": {
    "close": 10.2,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "8050": {
-   "close": 54.5,
+   "close": 51.7,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "8074": {
-   "close": 41.3,
+   "close": 41.0,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "8935": {
-   "close": 15.45,
+   "close": 14.95,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3711": {
-   "close": 536.0,
+   "close": 490.0,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "8028": {
-   "close": 159.0,
+   "close": 143.5,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2317": {
-   "close": 213.0,
+   "close": 206.0,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3227": {
-   "close": 191.5,
+   "close": 182.0,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3006": {
-   "close": 197.5,
+   "close": 183.5,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "5483": {
-   "close": 146.0,
+   "close": 137.0,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2303": {
-   "close": 88.1,
+   "close": 83.4,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "1514": {
-   "close": 74.8,
+   "close": 71.8,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3213": {
-   "close": 104.0,
+   "close": 103.0,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "9958": {
-   "close": 61.2,
+   "close": 58.2,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "1707": {
-   "close": 76.4,
+   "close": 77.1,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3706": {
-   "close": 62.3,
+   "close": 59.5,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2535": {
-   "close": 86.3,
-   "mavg": null,
-   "market": "twse",
-   "date": "2026-12-10"
-  },
-  "5328": {
-   "close": 35.3,
-   "mavg": null,
-   "market": "tpex",
-   "date": "2026-12-10"
-  },
-  "2363": {
-   "close": 41.6,
-   "mavg": null,
-   "market": "twse",
-   "date": "2026-12-10"
-  },
-  "2891": {
-   "close": 60.3,
-   "mavg": null,
-   "market": "twse",
-   "date": "2026-12-10"
-  },
-  "2006": {
-   "close": 90.1,
-   "mavg": null,
-   "market": "twse",
-   "date": "2026-12-10"
-  },
-  "5309": {
-   "close": 48.2,
-   "mavg": null,
-   "market": "tpex",
-   "date": "2026-12-10"
-  },
-  "3714": {
-   "close": 76.4,
-   "mavg": null,
-   "market": "twse",
-   "date": "2026-12-10"
-  },
-  "6150": {
    "close": 85.2,
    "mavg": null,
+   "market": "twse",
+   "date": "2026-12-11"
+  },
+  "5328": {
+   "close": 32.0,
+   "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
+  },
+  "2363": {
+   "close": 39.0,
+   "mavg": null,
+   "market": "twse",
+   "date": "2026-12-11"
+  },
+  "2891": {
+   "close": 57.0,
+   "mavg": null,
+   "market": "twse",
+   "date": "2026-12-11"
+  },
+  "2006": {
+   "close": 87.9,
+   "mavg": null,
+   "market": "twse",
+   "date": "2026-12-11"
+  },
+  "5309": {
+   "close": 44.95,
+   "mavg": null,
+   "market": "tpex",
+   "date": "2026-12-11"
+  },
+  "3714": {
+   "close": 71.1,
+   "mavg": null,
+   "market": "twse",
+   "date": "2026-12-11"
+  },
+  "6150": {
+   "close": 88.0,
+   "mavg": null,
+   "market": "tpex",
+   "date": "2026-12-11"
   },
   "5258": {
-   "close": 45.8,
+   "close": 47.2,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3306": {
-   "close": 41.1,
+   "close": 38.9,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "8163": {
-   "close": 22.65,
+   "close": 21.65,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2880": {
-   "close": 41.45,
+   "close": 40.55,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "1605": {
-   "close": 29.1,
-   "mavg": null,
-   "market": "twse",
-   "date": "2026-12-10"
-  },
-  "3716": {
-   "close": 29.9,
-   "mavg": null,
-   "market": "twse",
-   "date": "2026-12-10"
-  },
-  "2887": {
-   "close": 32.1,
-   "mavg": null,
-   "market": "twse",
-   "date": "2026-12-10"
-  },
-  "1734": {
    "close": 27.8,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
+  },
+  "3716": {
+   "close": 29.35,
+   "mavg": null,
+   "market": "twse",
+   "date": "2026-12-11"
+  },
+  "2887": {
+   "close": 30.85,
+   "mavg": null,
+   "market": "twse",
+   "date": "2026-12-11"
+  },
+  "1734": {
+   "close": 27.4,
+   "mavg": null,
+   "market": "twse",
+   "date": "2026-12-11"
   },
   "2352": {
-   "close": 26.7,
+   "close": 25.55,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "1733": {
-   "close": 29.75,
+   "close": 29.4,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "8215": {
-   "close": 21.1,
+   "close": 19.95,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2883": {
-   "close": 28.9,
+   "close": 28.2,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3041": {
-   "close": 17.5,
+   "close": 16.6,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2371": {
-   "close": 25.05,
+   "close": 23.7,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "4168": {
-   "close": 19.55,
+   "close": 20.55,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "1101": {
-   "close": 24.4,
+   "close": 23.5,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3027": {
-   "close": 12.65,
+   "close": 12.1,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3038": {
-   "close": 17.3,
+   "close": 16.8,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3360": {
-   "close": 11.2,
+   "close": 10.75,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "1414": {
-   "close": 17.4,
+   "close": 16.95,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2002": {
-   "close": 17.7,
+   "close": 17.1,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2405": {
-   "close": 13.1,
+   "close": 12.4,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "8011": {
-   "close": 13.75,
+   "close": 13.15,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "1432": {
-   "close": 13.65,
+   "close": 13.35,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "3625": {
-   "close": 13.8,
+   "close": 13.5,
    "mavg": null,
    "market": "tpex",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "1103": {
-   "close": 12.2,
+   "close": 11.85,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "8443": {
-   "close": 9.87,
+   "close": 10.0,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "2104": {
-   "close": 8.9,
+   "close": 8.41,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   }
  }
 }
