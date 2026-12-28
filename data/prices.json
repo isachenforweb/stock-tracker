@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-25 22:05",
+ "updated": "2026-12-29 00:58",
  "quotes": {
   "0050": {
-   "close": 89.25,
+   "close": 88.85,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   "006208": {
-   "close": 200.95,
+   "close": 199.9,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   "00935": {
-   "close": 43.11,
+   "close": 42.8,
    "mavg": null,
    "market": "twse",
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   "2330": {
    "close": 2120.0,
